@@ -5,6 +5,7 @@ name: Android APK check
 on:
   push:
     branches: ["verify/android-**"]
+  workflow_dispatch:
 
 permissions:
   contents: read
